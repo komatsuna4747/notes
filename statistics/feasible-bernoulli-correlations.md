@@ -88,7 +88,7 @@ and
 &=
 \sum_{j=1}^{m}\mathrm{Var}(X_j)
 +
-2\sum_{1\le j<k\le m}\mathrm{Cov}(X_j,X_k)\\
+2\sum_{1\le j\lt k\le m}\mathrm{Cov}(X_j,X_k)\\
 &=
 mp(1-p)+m(m-1)\rho p(1-p)\\
 &=
