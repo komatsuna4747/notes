@@ -1,0 +1,16 @@
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Secrets
+.env
+.env.*
+
+# Python / Node
+__pycache__/
+.venv/
+node_modules/
+
+# Claude Code local settings
+.claude/settings.local.json
