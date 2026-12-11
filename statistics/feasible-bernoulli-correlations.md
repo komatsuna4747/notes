@@ -1,5 +1,8 @@
 # Feasible correlations for Bernoulli outcomes
 
+> [!NOTE]
+> This proof is cited in a blog post. The link will be added here once the post is published.
+
 ## Proposition
 
 Let $m\ge 2$ be an integer, let $p\in(0,1)$, and let $\rho\in\mathbb R$.  Then there exists a probability space supporting a random vector
