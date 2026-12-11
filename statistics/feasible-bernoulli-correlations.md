@@ -21,7 +21,7 @@ P(X_j=1)=p
 and
 
 ```math
-\operatorname{Corr}(X_j,X_k)=\rho
+\mathrm{Corr}(X_j,X_k)=\rho
 \quad\text{for every }j\ne k,
 ```
 
@@ -61,15 +61,15 @@ Because $X_j$ is Bernoulli with parameter $p$,
 ```math
 E[X_j]=p,
 \qquad
-\operatorname{Var}(X_j)=p(1-p).
+\mathrm{Var}(X_j)=p(1-p).
 ```
 
 For $j\ne k$, the prescribed correlation implies
 
 ```math
-\operatorname{Cov}(X_j,X_k)
+\mathrm{Cov}(X_j,X_k)
 =
-\rho\sqrt{\operatorname{Var}(X_j)\operatorname{Var}(X_k)}
+\rho\sqrt{\mathrm{Var}(X_j)\mathrm{Var}(X_k)}
 =
 \rho p(1-p).
 ```
@@ -84,11 +84,11 @@ and
 
 ```math
 \begin{aligned}
-\operatorname{Var}(S)
+\mathrm{Var}(S)
 &=
-\sum_{j=1}^{m}\operatorname{Var}(X_j)
+\sum_{j=1}^{m}\mathrm{Var}(X_j)
 +
-2\sum_{1\le j<k\le m}\operatorname{Cov}(X_j,X_k)\\
+2\sum_{1\le j<k\le m}\mathrm{Cov}(X_j,X_k)\\
 &=
 mp(1-p)+m(m-1)\rho p(1-p)\\
 &=
@@ -102,10 +102,10 @@ mp(1-p)\{1+(m-1)\rho\}.
 Since $S$ is integer-valued, either $S\le a$ or $S\ge a+1$. Thus
 
 ```math
-(S-a)(S-a-1)\ge 0
+(S-a)(S-a-1)\ge 0.
 ```
 
-~~almost surely~~. Taking expectations gives
+Taking expectations gives
 
 ```math
 E[S^2]-(2a+1)\mu+a(a+1)\ge 0.
@@ -115,7 +115,7 @@ Therefore,
 
 ```math
 \begin{aligned}
-\operatorname{Var}(S)
+\mathrm{Var}(S)
 &=E[S^2]-\mu^2\\
 &\ge (2a+1)\mu-a(a+1)-\mu^2\\
 &=(2a+1)(a+\delta)-a(a+1)-(a+\delta)^2\\
@@ -124,11 +124,11 @@ Therefore,
 \tag{2}
 ```
 
-Moreover, $0\le S\le m$, so $S^2\le mS$ ~~almost surely~~. Hence
+Moreover, $0\le S\le m$, so $S^2\le mS$. Hence
 
 ```math
 \begin{aligned}
-\operatorname{Var}(S)
+\mathrm{Var}(S)
 &=E[S^2]-\mu^2\\
 &\le m\mu-\mu^2\\
 &=m^2p(1-p).
@@ -376,7 +376,7 @@ Using (4),
 \begin{aligned}
 E_q[S(S-1)]
 &=E_q[S^2]-E_q[S]\\
-&=\operatorname{Var}_q(S)+(E_q[S])^2-E_q[S]\\
+&=\mathrm{Var}_q(S)+(E_q[S])^2-E_q[S]\\
 &=v+m^2p^2-mp\\
 &=mp(1-p)\{1+(m-1)\rho\}+m^2p^2-mp\\
 &=m(m-1)p^2+m(m-1)\rho p(1-p).
@@ -392,17 +392,17 @@ E[X_jX_k]=p^2+\rho p(1-p).
 Together with (6), this gives
 
 ```math
-\operatorname{Cov}(X_j,X_k)
+\mathrm{Cov}(X_j,X_k)
 =
 E[X_jX_k]-E[X_j]E[X_k]
 =
 \rho p(1-p).
 ```
 
-Since $\operatorname{Var}(X_j)=\operatorname{Var}(X_k)=p(1-p)>0$,
+Since $\mathrm{Var}(X_j)=\mathrm{Var}(X_k)=p(1-p)>0$,
 
 ```math
-\operatorname{Corr}(X_j,X_k)=\rho.
+\mathrm{Corr}(X_j,X_k)=\rho.
 ```
 
 Thus the required random vector exists. This proves sufficiency and completes the proof. $\square$
@@ -426,7 +426,7 @@ S=\sum_{j=1}^{m}X_j.
 Since
 
 ```math
-\operatorname{Var}(S)
+\mathrm{Var}(S)
 =mp(1-p)\{1+(m-1)\rho\},
 ```
 
