@@ -94,7 +94,7 @@ mp(1-p)+m(m-1)\rho p(1-p)\\
 &=
 mp(1-p)\{1+(m-1)\rho\}.
 \end{aligned}
-\tag{1}
+\qquad(1)
 ```
 
 #### Step 2. Bound the variance from below and above
@@ -121,7 +121,7 @@ Therefore,
 &=(2a+1)(a+\delta)-a(a+1)-(a+\delta)^2\\
 &=\delta(1-\delta).
 \end{aligned}
-\tag{2}
+\qquad(2)
 ```
 
 Moreover, $0\le S\le m$, so $S^2\le mS$. Hence
@@ -133,7 +133,7 @@ Moreover, $0\le S\le m$, so $S^2\le mS$. Hence
 &\le m\mu-\mu^2\\
 &=m^2p(1-p).
 \end{aligned}
-\tag{3}
+\qquad(3)
 ```
 
 #### Step 3. Convert the variance bounds into correlation bounds
@@ -264,7 +264,7 @@ and
 \sum_{s=0}^{m}(s-\mu)^2q(s)
 =(1-t)v_{\min}+tv_{\max}
 =v.
-\tag{4}
+\qquad(4)
 ```
 
 #### Step 3. Construct the Bernoulli vector
@@ -287,7 +287,7 @@ and define
 
 ```math
 f(x)=\frac{q(s(x))}{\binom{m}{s(x)}}.
-\tag{5}
+\qquad(5)
 ```
 
 The function $f$ is nonnegative. For each $s$, exactly $\binom ms$ vectors have $s(x)=s$. Therefore,
@@ -348,7 +348,7 @@ P(X_j=1)
 =
 \frac{E_q[S]}m
 =p.
-\tag{6}
+\qquad(6)
 ```
 
 #### Step 5. Verify the pairwise correlations
@@ -367,7 +367,7 @@ For $s<2$, both sides equal zero. Hence
 E[X_jX_k]
 =
 \frac{E_q[S(S-1)]}{m(m-1)}.
-\tag{7}
+\qquad(7)
 ```
 
 Using (4),
